@@ -1,0 +1,1 @@
+{"timestamp": "2026-04-09T10:11:22.326752", "topic_id": "topic1", "user": "What is machine learning?", "assistant": "I encountered an issue generating a response. Please try again. (Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CZt1wrXHwrfeaK9Mpe3ep'})"}

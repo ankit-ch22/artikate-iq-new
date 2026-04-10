@@ -1,0 +1,80 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: iqore_ml_postgres
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_ml_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - ml-network
+      - iqore-network   # shared with Node backend so brain map DB is reachable
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: iqore_ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama   # models stored in named volume, persist across restarts
+    restart: unless-stopped
+    networks:
+      - ml-network
+
+  app:
+    build: .
+    container_name: iqore_ml_service
+    env_file:
+      - .env
+    ports:
+      - "8010:8010"
+    environment:
+      - DB_HOST=postgres
+      - DB_PORT=5432
+      - IQ_DB_HOST=iqore_postgres   # Node backend's postgres container
+      - IQ_DB_PORT=5432
+    volumes:
+      - ./vectorstores:/app/vectorstores
+      - ./users:/app/users
+      - ./prompts:/app/prompts
+      - iq_uploads_data:/app/uploads
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8010/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - ml-network
+      - iqore-network   # reach Node backend DB
+
+volumes:
+  postgres_ml_data:
+  ollama_data:
+  iq_uploads_data:
+    external: true
+    name: iq_backend-main_uploads_data
+
+networks:
+  ml-network:
+    driver: bridge
+  iqore-network:
+    external: true   # created by Node backend's docker-compose
