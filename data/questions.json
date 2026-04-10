@@ -1,0 +1,1162 @@
+[
+  {
+    "id": 1,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "What is the next number in this sequence?",
+    "question_sub_text": "3, 9, 27, 81, ___",
+    "options": [
+      { "id": "1", "content": "108" },
+      { "id": "2", "content": "162" },
+      { "id": "3", "content": "243" },
+      { "id": "4", "content": "324" }
+    ],
+    "correct_answer": { "id": "3", "content": "243" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 2,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Which statement must be true?",
+    "question_sub_text": "All bloops are razzles. All razzles are squibs.",
+    "options": [
+      { "id": "1", "content": "All squibs are bloops" },
+      { "id": "2", "content": "All bloops are squibs" },
+      { "id": "3", "content": "Some squibs are bloops" },
+      { "id": "4", "content": "No bloops are squibs" }
+    ],
+    "correct_answer": { "id": "2", "content": "All bloops are squibs" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 3,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Odd-one-out: Which word does not belong with the others?",
+    "options": [
+      { "id": "1", "content": "Tulip" },
+      { "id": "2", "content": "Rose" },
+      { "id": "3", "content": "Oak" },
+      { "id": "4", "content": "Lily" }
+    ],
+    "correct_answer": { "id": "3", "content": "Oak" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 4,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Analogy: Cell is to Organ as Brick is to _____",
+    "options": [
+      { "id": "1", "content": "Cement" },
+      { "id": "2", "content": "Wall" },
+      { "id": "3", "content": "Mortar" },
+      { "id": "4", "content": "Clay" }
+    ],
+    "correct_answer": { "id": "2", "content": "Wall" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 5,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "In a standard 52-card deck, how many cards are both red and face cards?",
+    "options": [
+      { "id": "1", "content": "2" },
+      { "id": "2", "content": "4" },
+      { "id": "3", "content": "6" },
+      { "id": "4", "content": "8" }
+    ],
+    "correct_answer": { "id": "3", "content": "6" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 6,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 },
+      { "key": "processing_speed", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "If 1 January 2026 falls on a Thursday, what weekday is 1 January 2027?",
+    "options": [
+      { "id": "1", "content": "Friday" },
+      { "id": "2", "content": "Saturday" },
+      { "id": "3", "content": "Sunday" },
+      { "id": "4", "content": "Monday" }
+    ],
+    "correct_answer": { "id": "1", "content": "Friday" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 7,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Given A > B and B > C, which statement must be true?",
+    "options": [
+      { "id": "1", "content": "A > C" },
+      { "id": "2", "content": "C > A" },
+      { "id": "3", "content": "B > A" },
+      { "id": "4", "content": "A = C" }
+    ],
+    "correct_answer": { "id": "1", "content": "A > C" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 8,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A bookstore sells pens at ₹15 each or a box of 5 for ₹60. What is the minimum cost to buy exactly 13 pens?",
+    "options": [
+      { "id": "1", "content": "₹150" },
+      { "id": "2", "content": "₹165" },
+      { "id": "3", "content": "₹180" },
+      { "id": "4", "content": "₹195" }
+    ],
+    "correct_answer": { "id": "2", "content": "₹165" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 9,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Which fraction is exactly halfway between ⅓ and ½?",
+    "options": [
+      { "id": "1", "content": "5⁄12" },
+      { "id": "2", "content": "7⁄12" },
+      { "id": "3", "content": "5⁄6" },
+      { "id": "4", "content": "2⁄5" }
+    ],
+    "correct_answer": { "id": "1", "content": "5⁄12" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 10,
+    "dimension": "Analytical Reasoning",
+    "dims": [
+      { "key": "logical_reasoning", "weight": 1.0 },
+      { "key": "attention_focus", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "In a three-circle Venn diagram, how many regions contain exactly two sets but not the third?",
+    "options": [
+      { "id": "1", "content": "1" },
+      { "id": "2", "content": "2" },
+      { "id": "3", "content": "3" },
+      { "id": "4", "content": "4" }
+    ],
+    "correct_answer": { "id": "3", "content": "3" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 11,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 }
+    ],
+    "type": "text",
+    "question_text": "Type them in the same order.",
+    "question_sub_text": "7 2 9 4 6",
+    "correct_answer": "72946",
+    "max_time_allowed": null
+  },
+  {
+    "id": 12,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "attention_focus", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "Type them in reverse order.",
+    "question_sub_text": "3 8 1 5",
+    "correct_answer": "5183",
+    "max_time_allowed": null
+  },
+  {
+    "id": 13,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "attention_focus", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "What is the third item?",
+    "question_sub_text": "[Image of Apple] Text: apple, [Image of Chair] Text: chair, [Image of Cloud]: Text: cloud, [Image of River] Text: river, [Image of Gold Brick] Text: gold. Item only visible for 3 secs",
+    "correct_answer": "cloud",
+    "max_time_allowed": null
+  },
+  {
+    "id": 14,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "attention_focus", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "4x4 grid shown. Which digit was in row 2, column 3?",
+    "question_sub_text": "5 6 3 0, 3 7 2 1, 9 5 6 2, 8 4 8 1",
+    "correct_answer": "2",
+    "max_time_allowed": null
+  },
+  {
+    "id": 15,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 }
+    ],
+    "type": "text",
+    "question_text": "Click keys in same order.",
+    "question_sub_text": "[up → down → right → left]",
+    "correct_answer": "2-5-9-4",
+    "max_time_allowed": null
+  },
+  {
+    "id": 16,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "attention_focus", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "What was the fifth word?",
+    "question_sub_text": "\"A tiny bird perched quietly on the rusty mailbox.\"",
+    "correct_answer": "quietly",
+    "max_time_allowed": null
+  },
+  {
+    "id": 17,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "Solve mentally:",
+    "question_sub_text": "12 + 7 - 3 × 2 = ?",
+    "correct_answer": "13",
+    "max_time_allowed": null
+  },
+  {
+    "id": 18,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "processing_speed", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "Type them alphabetically.",
+    "question_sub_text": "L G K Q T",
+    "correct_answer": "GKLQT",
+    "max_time_allowed": null
+  },
+  {
+    "id": 19,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "Which two adjectives appeared in:",
+    "question_sub_text": "\"She swiftly closed the heavy wooden door behind her.\"?",
+    "correct_answer": "heavy,wooden",
+    "max_time_allowed": null
+  },
+  {
+    "id": 20,
+    "dimension": "Working Memory",
+    "dims": [
+      { "key": "working_memory", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "text",
+    "question_text": "Add these numbers mentally: Enter the total.",
+    "question_sub_text": "24, 57, 38",
+    "correct_answer": "119",
+    "max_time_allowed": null
+  },
+  {
+    "id": 21,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "14 × 6 − 32 = ?",
+    "options": [
+      { "id": "1", "content": "40" },
+      { "id": "2", "content": "52" },
+      { "id": "3", "content": "56" },
+      { "id": "4", "content": "68" }
+    ],
+    "correct_answer": { "id": "2", "content": "52" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 22,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "(17 + 8) ÷ 5 = ?",
+    "options": [
+      { "id": "1", "content": "3" },
+      { "id": "2", "content": "4" },
+      { "id": "3", "content": "5" },
+      { "id": "4", "content": "25" }
+    ],
+    "correct_answer": { "id": "3", "content": "5" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 23,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Which is the smallest decimal?",
+    "options": [
+      { "id": "1", "content": "0.29" },
+      { "id": "2", "content": "0.294" },
+      { "id": "3", "content": "0.298" },
+      { "id": "4", "content": "0.30" }
+    ],
+    "correct_answer": { "id": "1", "content": "0.29" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 24,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Without a calculator,",
+    "question_sub_text": "8% of 250 = ?",
+    "options": [
+      { "id": "1", "content": "18" },
+      { "id": "2", "content": "20" },
+      { "id": "3", "content": "22" },
+      { "id": "4", "content": "25" }
+    ],
+    "correct_answer": { "id": "2", "content": "20" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 25,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Pick the correctly spelled word:",
+    "options": [
+      { "id": "1", "content": "Occurence" },
+      { "id": "2", "content": "Occurrence" },
+      { "id": "3", "content": "Occurrance" },
+      { "id": "4", "content": "Occurrense" }
+    ],
+    "correct_answer": { "id": "2", "content": "Occurrence" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 26,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Synonym of \"candid\" is _____.",
+    "options": [
+      { "id": "1", "content": "Frank" },
+      { "id": "2", "content": "Secretive" },
+      { "id": "3", "content": "False" },
+      { "id": "4", "content": "Reserved" }
+    ],
+    "correct_answer": { "id": "1", "content": "Frank" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 27,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Which pair sums to 47?",
+    "options": [
+      { "id": "1", "content": "19 & 29" },
+      { "id": "2", "content": "23 & 24" },
+      { "id": "3", "content": "21 & 28" },
+      { "id": "4", "content": "25 & 21" }
+    ],
+    "correct_answer": { "id": "2", "content": "23 & 24" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 28,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A train covers 90 km in 1 h 30 m. Its average speed is ____ km/h.",
+    "options": [
+      { "id": "1", "content": "45" },
+      { "id": "2", "content": "60" },
+      { "id": "3", "content": "75" },
+      { "id": "4", "content": "120" }
+    ],
+    "correct_answer": { "id": "2", "content": "60" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 29,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Unscramble the letters to form a city.",
+    "question_sub_text": "N O L O D N",
+    "options": [
+      { "id": "1", "content": "LONDON" },
+      { "id": "2", "content": "NODLON" },
+      { "id": "3", "content": "LONOND" },
+      { "id": "4", "content": "ONDLON" }
+    ],
+    "correct_answer": { "id": "1", "content": "LONDON" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 30,
+    "dimension": "Processing Speed",
+    "dims": [
+      { "key": "processing_speed", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Exactly 15 days after Thursday is _____.",
+    "options": [
+      { "id": "1", "content": "Friday" },
+      { "id": "2", "content": "Saturday" },
+      { "id": "3", "content": "Sunday" },
+      { "id": "4", "content": "Monday" }
+    ],
+    "correct_answer": { "id": "1", "content": "Friday" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 31,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Count the letter \"F\" in:",
+    "question_sub_text": "\"Finished files are the result of years of scientific study combined with the experience of years.\"",
+    "options": [
+      { "id": "1", "content": "3" },
+      { "id": "2", "content": "4" },
+      { "id": "3", "content": "6" },
+      { "id": "4", "content": "7" }
+    ],
+    "correct_answer": { "id": "3", "content": "6" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 32,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "In \"A B A C B C A B C\", how many times does the pattern \"A B\" occur?",
+    "options": [
+      { "id": "1", "content": "2" },
+      { "id": "2", "content": "3" },
+      { "id": "3", "content": "4" },
+      { "id": "4", "content": "5" }
+    ],
+    "correct_answer": { "id": "1", "content": "2" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 33,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "working_memory", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "What is the middle letter of \"G A T E W A Y\"?",
+    "options": [
+      { "id": "1", "content": "A" },
+      { "id": "2", "content": "E" },
+      { "id": "3", "content": "T" },
+      { "id": "4", "content": "W" }
+    ],
+    "correct_answer": { "id": "2", "content": "E" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 34,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Which numbers in 12, 15, 18, 20, 30 are divisible by both 3 and 5?",
+    "options": [
+      { "id": "1", "content": "15 only" },
+      { "id": "2", "content": "30 only" },
+      { "id": "3", "content": "15 and 30" },
+      { "id": "4", "content": "None" }
+    ],
+    "correct_answer": { "id": "3", "content": "15 and 30" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 35,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "working_memory", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "After seeing the colours \"red, blue, green, yellow, red, green, blue, red\", which colour appeared most?",
+    "question_sub_text": "[Show colored dots, one after other]",
+    "options": [
+      { "id": "1", "content": "Red" },
+      { "id": "2", "content": "Blue" },
+      { "id": "3", "content": "Green" },
+      { "id": "4", "content": "Yellow" }
+    ],
+    "correct_answer": { "id": "1", "content": "Red" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 36,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Identify the odd symbol:",
+    "question_sub_text": "♣ ♣ ♠ ♣ ♣",
+    "options": [
+      { "id": "1", "content": "1st" },
+      { "id": "2", "content": "2nd" },
+      { "id": "3", "content": "3rd" },
+      { "id": "4", "content": "4th" }
+    ],
+    "correct_answer": { "id": "3", "content": "3rd" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 37,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "In the grid below, how many 7s are there?",
+    "question_sub_text": "7 2 7 4, 5 7 6 7, 1 3 7 8, 9 0 2 7",
+    "options": [
+      { "id": "1", "content": "5" },
+      { "id": "2", "content": "6" },
+      { "id": "3", "content": "7" },
+      { "id": "4", "content": "8" }
+    ],
+    "correct_answer": { "id": "2", "content": "6" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 38,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "If you read 25 pages in 10 minutes, how many pages will you read in 26 minutes at the same speed?",
+    "options": [
+      { "id": "1", "content": "52" },
+      { "id": "2", "content": "60" },
+      { "id": "3", "content": "65" },
+      { "id": "4", "content": "75" }
+    ],
+    "correct_answer": { "id": "3", "content": "65" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 39,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "verbal_comprehension", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Spot the repeated word in",
+    "question_sub_text": "\"She decided to to walk home.\"",
+    "options": [
+      { "id": "1", "content": "She" },
+      { "id": "2", "content": "decided" },
+      { "id": "3", "content": "to" },
+      { "id": "4", "content": "home" }
+    ],
+    "correct_answer": { "id": "3", "content": "to" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 40,
+    "dimension": "Attention & Focus",
+    "dims": [
+      { "key": "attention_focus", "weight": 1.0 },
+      { "key": "quantitative_aptitude", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Fill the missing number so each row totals 22:",
+    "question_sub_text": "8   3  11, 6   5  11, 4   ?  11",
+    "options": [
+      { "id": "1", "content": "6" },
+      { "id": "2", "content": "7" },
+      { "id": "3", "content": "8" },
+      { "id": "4", "content": "11" }
+    ],
+    "correct_answer": { "id": "2", "content": "7" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 41,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A colleague criticises you publicly. Your best initial response is to _____.",
+    "options": [
+      { "id": "1", "content": "Defend your work on the spot" },
+      { "id": "2", "content": "Stay calm, thank them, and ask to discuss later" },
+      { "id": "3", "content": "Ignore the comment" },
+      { "id": "4", "content": "Complain to the manager" }
+    ],
+    "correct_answer": { "id": "2", "content": "Stay calm, thank them, and ask to discuss later" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 42,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Your project misses its deadline. What do you do first?",
+    "options": [
+      { "id": "1", "content": "Analyse and share reasons with the team" },
+      { "id": "2", "content": "Find someone to blame" },
+      { "id": "3", "content": "Stay silent" },
+      { "id": "4", "content": "Promise weekend work without a plan" }
+    ],
+    "correct_answer": { "id": "1", "content": "Analyse and share reasons with the team" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 43,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "When overwhelmed, which coping strategy is most effective?",
+    "options": [
+      { "id": "1", "content": "Take a brief break to reset" },
+      { "id": "2", "content": "Vent to co-workers" },
+      { "id": "3", "content": "Push through with declining quality" },
+      { "id": "4", "content": "Scroll social media" }
+    ],
+    "correct_answer": { "id": "1", "content": "Take a brief break to reset" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 44,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A teammate harshly attacks your idea. To maintain collaboration, you should _____.",
+    "options": [
+      { "id": "1", "content": "Calmly explain your reasoning and invite their input" },
+      { "id": "2", "content": "Attack their ideas in return" },
+      { "id": "3", "content": "Avoid them" },
+      { "id": "4", "content": "Report them immediately" }
+    ],
+    "correct_answer": { "id": "1", "content": "Calmly explain your reasoning and invite their input" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 45,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "You made a mistake that impacts a client. The best action is to _____.",
+    "options": [
+      { "id": "1", "content": "Inform, apologise, and present a fix" },
+      { "id": "2", "content": "Hide the error" },
+      { "id": "3", "content": "Wait — it may resolve itself" },
+      { "id": "4", "content": "Blame external factors" }
+    ],
+    "correct_answer": { "id": "1", "content": "Inform, apologise, and present a fix" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 46,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "During a tense negotiation you feel anger rising. You should _____.",
+    "options": [
+      { "id": "1", "content": "Pause and suggest a short break" },
+      { "id": "2", "content": "Raise your voice" },
+      { "id": "3", "content": "Accept any terms to end it" },
+      { "id": "4", "content": "Walk out" }
+    ],
+    "correct_answer": { "id": "1", "content": "Pause and suggest a short break" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 47,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Manager adds urgent work when you're at capacity. You should _____.",
+    "options": [
+      { "id": "1", "content": "Negotiate priorities or resources" },
+      { "id": "2", "content": "Agree immediately" },
+      { "id": "3", "content": "Refuse outright" },
+      { "id": "4", "content": "Complain to peers only" }
+    ],
+    "correct_answer": { "id": "1", "content": "Negotiate priorities or resources" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 48,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A close colleague is under-performing. You should _____.",
+    "options": [
+      { "id": "1", "content": "Offer private support and ask how to help" },
+      { "id": "2", "content": "Publicly highlight mistakes" },
+      { "id": "3", "content": "Ignore it" },
+      { "id": "4", "content": "Report them with no warning" }
+    ],
+    "correct_answer": { "id": "1", "content": "Offer private support and ask how to help" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 49,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Pre-presentation anxiety: the MOST effective quick fix is _____.",
+    "options": [
+      { "id": "1", "content": "Two-minute deep-breathing" },
+      { "id": "2", "content": "Large coffee" },
+      { "id": "3", "content": "Rewrite slides last minute" },
+      { "id": "4", "content": "Cancel the talk" }
+    ],
+    "correct_answer": { "id": "1", "content": "Two-minute deep-breathing" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 50,
+    "dimension": "Emotional Regulation",
+    "dims": [
+      { "key": "emotional_resilience", "weight": 1.0 },
+      { "key": "metacognition", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "After a heated argument, the best way to restore relations is _____.",
+    "options": [
+      { "id": "1", "content": "Hold a follow-up talk to clarify and plan next steps" },
+      { "id": "2", "content": "Pretend it never happened" },
+      { "id": "3", "content": "Avoid future work together" },
+      { "id": "4", "content": "Email proving you were right" }
+    ],
+    "correct_answer": { "id": "1", "content": "Hold a follow-up talk to clarify and plan next steps" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 51,
+    "dimension": "Verbal Comprehension",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Despite the heavy rain, the match proceeded. The word \"proceeded\" most closely means:",
+    "options": [
+      { "id": "1", "content": "Stopped" },
+      { "id": "2", "content": "Continued" },
+      { "id": "3", "content": "Delayed" },
+      { "id": "4", "content": "Cancelled" }
+    ],
+    "correct_answer": { "id": "2", "content": "Continued" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 52,
+    "dimension": "Verbal Comprehension",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Which sentence is grammatically correct?",
+    "options": [
+      { "id": "1", "content": "Neither of the students have submitted their work" },
+      { "id": "2", "content": "Neither of the students has submitted their work" },
+      { "id": "3", "content": "Neither of the students are submitting their work" },
+      { "id": "4", "content": "Neither of the students were submitting their work" }
+    ],
+    "correct_answer": { "id": "2", "content": "Neither of the students has submitted their work" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 53,
+    "dimension": "Verbal Comprehension",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "\"The author's tone in the passage was sardonic.\" Sardonic means:",
+    "options": [
+      { "id": "1", "content": "Sincere and warm" },
+      { "id": "2", "content": "Bitterly mocking" },
+      { "id": "3", "content": "Deeply sorrowful" },
+      { "id": "4", "content": "Calmly neutral" }
+    ],
+    "correct_answer": { "id": "2", "content": "Bitterly mocking" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 54,
+    "dimension": "Verbal Comprehension",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Complete the analogy: Dictionary is to Words as Atlas is to _____",
+    "options": [
+      { "id": "1", "content": "Countries" },
+      { "id": "2", "content": "Maps" },
+      { "id": "3", "content": "Oceans" },
+      { "id": "4", "content": "History" }
+    ],
+    "correct_answer": { "id": "2", "content": "Maps" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 55,
+    "dimension": "Verbal Comprehension",
+    "dims": [
+      { "key": "verbal_comprehension", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "\"She was loquacious at the party.\" Loquacious means:",
+    "options": [
+      { "id": "1", "content": "Shy and reserved" },
+      { "id": "2", "content": "Elegantly dressed" },
+      { "id": "3", "content": "Talkative" },
+      { "id": "4", "content": "Visibly anxious" }
+    ],
+    "correct_answer": { "id": "3", "content": "Talkative" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 56,
+    "dimension": "Metacognition",
+    "dims": [
+      { "key": "metacognition", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "You've re-read a paragraph 3 times and still don't understand it. Best next step?",
+    "options": [
+      { "id": "1", "content": "Read it again faster" },
+      { "id": "2", "content": "Break it into sentences and summarise each" },
+      { "id": "3", "content": "Skip it entirely" },
+      { "id": "4", "content": "Ask someone immediately without trying again" }
+    ],
+    "correct_answer": { "id": "2", "content": "Break it into sentences and summarise each" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 57,
+    "dimension": "Metacognition",
+    "dims": [
+      { "key": "metacognition", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Which study method has the strongest evidence for long-term retention?",
+    "options": [
+      { "id": "1", "content": "Highlighting key passages" },
+      { "id": "2", "content": "Re-reading your notes" },
+      { "id": "3", "content": "Self-testing through recall" },
+      { "id": "4", "content": "Listening to recorded lectures" }
+    ],
+    "correct_answer": { "id": "3", "content": "Self-testing through recall" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 58,
+    "dimension": "Metacognition",
+    "dims": [
+      { "key": "metacognition", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "You consistently make the same type of error in maths tests. Best response?",
+    "options": [
+      { "id": "1", "content": "Practice more questions of any type" },
+      { "id": "2", "content": "Identify the exact pattern in your errors and target that specifically" },
+      { "id": "3", "content": "Move on to different topics" },
+      { "id": "4", "content": "Accept it as a permanent weakness" }
+    ],
+    "correct_answer": { "id": "2", "content": "Identify the exact pattern in your errors and target that specifically" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 59,
+    "dimension": "Metacognition",
+    "dims": [
+      { "key": "metacognition", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "You finish an exam 20 minutes early. Best use of time?",
+    "options": [
+      { "id": "1", "content": "Submit immediately" },
+      { "id": "2", "content": "Review uncertain answers, check for careless errors" },
+      { "id": "3", "content": "Only re-check the first three questions" },
+      { "id": "4", "content": "Change all uncertain answers to your first instinct" }
+    ],
+    "correct_answer": { "id": "2", "content": "Review uncertain answers, check for careless errors" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 60,
+    "dimension": "Metacognition",
+    "dims": [
+      { "key": "metacognition", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Before starting a complex task, the most effective strategy is:",
+    "options": [
+      { "id": "1", "content": "Begin immediately to save time" },
+      { "id": "2", "content": "Break the task into steps and estimate time for each" },
+      { "id": "3", "content": "Tackle the hardest part first regardless of structure" },
+      { "id": "4", "content": "Complete easier tasks first and leave hard ones for later" }
+    ],
+    "correct_answer": { "id": "2", "content": "Break the task into steps and estimate time for each" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 61,
+    "dimension": "Creativity & Divergence",
+    "dims": [
+      { "key": "creativity_divergence", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "How many months have 28 days?",
+    "options": [
+      { "id": "1", "content": "1 (only February)" },
+      { "id": "2", "content": "4" },
+      { "id": "3", "content": "6" },
+      { "id": "4", "content": "12" }
+    ],
+    "correct_answer": { "id": "4", "content": "12" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 62,
+    "dimension": "Creativity & Divergence",
+    "dims": [
+      { "key": "creativity_divergence", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "A rooster sits on a pointed roof ridge. It lays an egg. Which direction does the egg roll?",
+    "options": [
+      { "id": "1", "content": "Left side" },
+      { "id": "2", "content": "Right side" },
+      { "id": "3", "content": "Straight down the front slope" },
+      { "id": "4", "content": "Roosters don't lay eggs" }
+    ],
+    "correct_answer": { "id": "4", "content": "Roosters don't lay eggs" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 63,
+    "dimension": "Creativity & Divergence",
+    "dims": [
+      { "key": "creativity_divergence", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "Two fathers and two sons go fishing. Each catches exactly one fish. They bring home 3 fish. How?",
+    "options": [
+      { "id": "1", "content": "One fish was thrown back" },
+      { "id": "2", "content": "There are only 3 people — grandfather, father, son" },
+      { "id": "3", "content": "Two of them share one fish" },
+      { "id": "4", "content": "They miscounted" }
+    ],
+    "correct_answer": { "id": "2", "content": "There are only 3 people — grandfather, father, son" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 64,
+    "dimension": "Creativity & Divergence",
+    "dims": [
+      { "key": "creativity_divergence", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "You have one match. You enter a dark room with a candle, an oil lamp, and a fireplace. What do you light first?",
+    "options": [
+      { "id": "1", "content": "The candle" },
+      { "id": "2", "content": "The oil lamp" },
+      { "id": "3", "content": "The fireplace" },
+      { "id": "4", "content": "The match" }
+    ],
+    "correct_answer": { "id": "4", "content": "The match" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 65,
+    "dimension": "Creativity & Divergence",
+    "dims": [
+      { "key": "creativity_divergence", "weight": 1.0 },
+      { "key": "logical_reasoning", "weight": 0.5 }
+    ],
+    "type": "mcq",
+    "question_text": "A man is found dead in a locked room with 53 bicycles. What is the most plausible explanation?",
+    "options": [
+      { "id": "1", "content": "He was a bicycle dealer" },
+      { "id": "2", "content": "He fell off one of them" },
+      { "id": "3", "content": "\"Bicycle\" is a playing card brand — 53 cards means a deck plus one extra; he cheated" },
+      { "id": "4", "content": "The room was not actually locked" }
+    ],
+    "correct_answer": { "id": "3", "content": "\"Bicycle\" is a playing card brand — 53 cards means a deck plus one extra; he cheated" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 66,
+    "dimension": "Quantitative Aptitude",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "A shirt costs £20 after a 20% discount. What was the original price?",
+    "options": [
+      { "id": "1", "content": "£22" },
+      { "id": "2", "content": "£24" },
+      { "id": "3", "content": "£25" },
+      { "id": "4", "content": "£26" }
+    ],
+    "correct_answer": { "id": "3", "content": "£25" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 67,
+    "dimension": "Quantitative Aptitude",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "6 workers complete a job in 8 days. How many days will 4 workers take?",
+    "options": [
+      { "id": "1", "content": "10" },
+      { "id": "2", "content": "12" },
+      { "id": "3", "content": "14" },
+      { "id": "4", "content": "16" }
+    ],
+    "correct_answer": { "id": "2", "content": "12" },
+    "max_time_allowed": null
+  },
+  {
+    "id": 68,
+    "dimension": "Quantitative Aptitude",
+    "dims": [
+      { "key": "quantitative_aptitude", "weight": 1.0 }
+    ],
+    "type": "mcq",
+    "question_text": "Two coins are flipped. What is the probability of getting at least one head?",
+    "options": [
+      { "id": "1", "content": "1/4" },
+      { "id": "2", "content": "1/2" },
+      { "id": "3", "content": "3/4" },
+      { "id": "4", "content": "1" }
+    ],
+    "correct_answer": { "id": "3", "content": "3/4" },
+    "max_time_allowed": null
+  }
+]

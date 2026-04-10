@@ -1,0 +1,52 @@
+{
+  "name": "iqore.git",
+  "version": "1.0.0",
+  "description": "Iqore Backend",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "db:migrate": "prisma migrate dev",
+    "db:push": "prisma db push",
+    "db:studio": "prisma studio",
+    "db:generate": "prisma generate"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiyakeshwani/Iqore.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jiyakeshwani/Iqore/issues"
+  },
+  "homepage": "https://github.com/jiyakeshwani/Iqore#readme",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/client-ses": "^3.906.0",
+    "axios": "^1.11.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^4.18.2",
+    "express-session": "^1.18.2",
+    "form-data": "^4.0.4",
+    "fs-extra": "^11.3.1",
+    "google-auth-library": "^10.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "@prisma/client": "^5.22.0",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.0",
+    "nodemailer": "^7.0.9",
+    "openai": "^4.0.0",
+    "pdf-parse": "^1.1.1",
+    "uuid": "^11.1.0",
+    "uuidv4": "^6.2.13"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  }
+}

@@ -1,0 +1,175 @@
+// prisma/schema.prisma
+// =====================
+// PostgreSQL schema for Artikate iQ backend.
+// Replaces all Mongoose models.
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x"]
+}
+
+// ---------------------------------------------------------------------------
+// User
+// ---------------------------------------------------------------------------
+
+model User {
+  id              String   @id @default(uuid())
+  userId          String   @unique @default(uuid())  // separate business-level UUID (used in JWT)
+  name            String
+  email           String   @unique
+  password        String
+  googleId        String?  @unique
+  isEmailVerified Boolean  @default(false)
+  brainMap        Json?    // JSONB — full brain map snapshot (9 dims, ocs, tier, archetype)
+  createdAt       DateTime @default(now())
+
+  testSessions TestSession[]
+  testAttempts TestAttempt[]
+  chatSessions Chat[]
+  topics       Topic[]
+
+  @@map("users")
+}
+
+// ---------------------------------------------------------------------------
+// OTP
+// ---------------------------------------------------------------------------
+
+model Otp {
+  id        String   @id @default(uuid())
+  email     String
+  code      String
+  expiresAt DateTime
+  attempts  Int      @default(0)
+  isUsed    Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  @@index([email, isUsed])
+  @@map("otps")
+}
+
+// ---------------------------------------------------------------------------
+// Question
+// ---------------------------------------------------------------------------
+
+model Question {
+  id              Int      @id                 // numeric id seeded from questions.json (not auto)
+  dimension       String
+  dims            Json?                        // multi-dim tags: [{ key, weight }]
+  type            String   @default("mcq")    // "mcq" | "text"
+  questionText    String   @map("question_text")
+  questionSubText String?  @map("question_sub_text")
+  options         Json?                        // [{ id, content }]
+  correctAnswer   Json     @map("correct_answer") // { id, content }
+  maxTimeAllowed  Int?     @map("max_time_allowed")
+  isActive        Boolean  @default(true)
+
+  @@index([dimension, isActive])
+  @@map("questions")
+}
+
+// ---------------------------------------------------------------------------
+// TestSession  (active session created when user starts a quiz)
+// ---------------------------------------------------------------------------
+
+model TestSession {
+  id                    String    @id @default(uuid())
+  sessionId             String    @unique @default(uuid())
+  userId                String
+  status                String    @default("in_progress") // in_progress | completed | expired
+  questions             Json                               // snapshot of questions shown
+  answers               Json      @default("[]")
+  totalQuestions        Int       @default(15)
+  questionsPerDimension Int       @default(3)
+  score                 Float?
+  dimensionScores       Json?
+  totalTimeTaken        Int?
+  startedAt             DateTime  @default(now())
+  completedAt           DateTime?
+  expiresAt             DateTime
+
+  user User @relation(fields: [userId], references: [userId])
+
+  @@index([userId, status])
+  @@map("test_sessions")
+}
+
+// ---------------------------------------------------------------------------
+// TestAttempt  (immutable record after submission — v2 shape with ML fields)
+// ---------------------------------------------------------------------------
+
+model TestAttempt {
+  id                   String    @id @default(uuid())
+  attemptId            String    @unique @default(uuid())
+  userId               String
+  questions            Json                              // [{ id, dimension, type }]
+  answers              Json                              // [{ questionId, userAnswer, time_taken_in_seconds }]
+  totalQuestions       Int
+  score                Float?
+  totalTimeTaken       Int?
+  completedAt          DateTime?
+  mlTotalScore         Float?
+  mlStrongestDimension String?
+  mlWeakestDimension   String?
+  mlPersonaTags        Json?
+  mlSummary            String?
+  mlInsights           Json?
+
+  user User @relation(fields: [userId], references: [userId])
+
+  @@index([userId, completedAt])
+  @@map("test_attempts")
+}
+
+// ---------------------------------------------------------------------------
+// Chat  (session-based chat with embedded messages array)
+// ---------------------------------------------------------------------------
+
+model Chat {
+  id        String   @id @default(uuid())
+  userId    String
+  sessionId String   @unique @default(uuid())
+  subName   String?
+  testField String?
+  topic     String?                           // topicId for isolation
+  role      String   @default("system")
+  content   String?
+  status    String   @default("active")       // active | closed
+  messages  Json     @default("[]")           // [{ role, content, timestamp }]
+  fastApiId String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [userId])
+
+  @@index([userId, status])
+  @@index([userId, topic])
+  @@map("chats")
+}
+
+// ---------------------------------------------------------------------------
+// Topic  (user knowledge base — PDF uploaded, text extracted, stored in S3)
+// ---------------------------------------------------------------------------
+
+model Topic {
+  id                String   @id @default(uuid())
+  userId            String
+  topicName         String
+  originalFileName  String?
+  fileSize          Int?
+  knowledgeBasePath String?  // S3 URL
+  extractedText     String?
+  status            String   @default("processing") // processing | completed | failed
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [userId])
+
+  @@unique([userId, topicName])
+  @@map("topics")
+}
